@@ -1,14 +1,14 @@
 {
   "repository_name": "autodailysolver-dsa-2026-W50",
   "total_target": 112,
-  "total_solved": 4,
-  "completion_percentage": 3.6,
+  "total_solved": 5,
+  "completion_percentage": 4.5,
   "is_completed": false,
   "current_pointer": {
     "day": 1,
     "level": 3,
-    "question": 1,
-    "folder_path": "day-01/level-03/question-01/"
+    "question": 2,
+    "folder_path": "day-01/level-03/question-02/"
   },
   "solved_solutions": [
     {
@@ -49,8 +49,18 @@
       "title": "Find All Duplicates in an Array",
       "difficulty": "Easy",
       "topic": "Arrays & Hashing",
-      "commit_sha": "f149a99b3c7ad3e7e9bac337bd8068a9403aebc4"
+      "commit_sha": "92b109006acc656c201f5efc5462f14d17441b5b"
+    },
+    {
+      "day": 1,
+      "level": 3,
+      "question": 1,
+      "folder": "day-01/level-03/question-01/",
+      "title": "Move Zeroes",
+      "difficulty": "Easy",
+      "topic": "Arrays & Hashing",
+      "commit_sha": ""
     }
   ],
-  "last_updated": "2026-12-13T04:12:26.350127+00:00"
+  "last_updated": "2026-12-13T04:28:23.820744+00:00"
 }
