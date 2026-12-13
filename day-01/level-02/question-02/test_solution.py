@@ -1,30 +1,19 @@
 import unittest
+from typing import List
 
-class TestFindMaxLength(unittest.TestCase):
+class TestFindDuplicates(unittest.TestCase):
     def test_example1(self):
-        self.assertEqual(find_max_length([0, 1]), 2)
-
+        self.assertEqual(find_duplicates([4,3,2,7,8,2,3,1]), [2,3])
     def test_example2(self):
-        self.assertEqual(find_max_length([0, 1, 0]), 2)
-
+        self.assertEqual(find_duplicates([1,1,2]), [1])
     def test_example3(self):
-        self.assertEqual(find_max_length([0, 0, 1]), 2)
+        self.assertEqual(find_duplicates([1]), [])
+    def test_no_duplicates(self):
+        self.assertEqual(find_duplicates([1,2,3,4]), [])
+    def test_multiple_duplicates(self):
+        self.assertEqual(find_duplicates([1,1,2,2,3,3]), [1,2,3])
+    def test_all_duplicates_missing_numbers(self):
+        self.assertEqual(find_duplicates([2,2,3,3]), [2,3])
 
-    def test_all_zeros(self):
-        self.assertEqual(find_max_length([0, 0, 0, 0]), 0)
-
-    def test_all_ones(self):
-        self.assertEqual(find_max_length([1, 1, 1, 1]), 0)
-
-    def test_alternating(self):
-        self.assertEqual(find_max_length([0, 1, 0, 1, 0, 1]), 6)
-
-    def test_empty(self):
-        self.assertEqual(find_max_length([]), 0)
-
-    def test_single_element(self):
-        self.assertEqual(find_max_length([0]), 0)
-        self.assertEqual(find_max_length([1]), 0)
-
-    def test_complex(self):
-        self.assertEqual(find_max_length([0,0,1,0,0,1,1]), 6)
+if __name__ == '__main__':
+    unittest.main()

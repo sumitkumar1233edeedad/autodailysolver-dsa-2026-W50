@@ -1,4 +1,4 @@
-# Maximum Length of Subarray with Equal Number of 0s and 1s
+# Find All Duplicates in an Array
 
 - **Day:** `Day 01`
 - **Level:** `Level 02`
@@ -11,41 +11,52 @@
 
 ## 📝 Problem Statement
 
-Given a binary array `nums`, return the maximum length of a contiguous subarray that contains an equal number of 0s and 1s.
+**Problem**
+Given an integer array `nums` of length `n` where all elements are in the range `[1, n]` inclusive, some elements appear exactly twice and others appear exactly once. Return a list of all the integers that appear twice.
 
-### Constraints
-- `1 <= nums.length <= 10^5`
-- `nums[i]` is either 0 or 1.
+You must solve the problem **without using extra space** (apart from the output list) and in **O(n)** time.
 
-### Examples
-**Example 1:**
-- Input: `nums = [0, 1]`
-- Output: `2`
-- The whole array `[0, 1]` has one 0 and one 1.
+**Constraints**
+- `1 <= n <= 10^5`
+- `1 <= nums[i] <= n`
+- Each integer appears either once or twice.
 
-**Example 2:**
-- Input: `nums = [0, 1, 0]`
-- Output: `2`
-- The subarrays `[0, 1]` (indices 0-1) or `[1, 0]` (indices 1-2) both have length 2 and equal counts.
+**Examples**
 
-**Example 3:**
-- Input: `nums = [0, 0, 1]`
-- Output: `2`
-- The subarray `[0, 1]` (indices 1-2) has one 0 and one 1.
+Example 1:
+Input: `nums = [4,3,2,7,8,2,3,1]`
+Output: `[2,3]`
+Explanation: The numbers 2 and 3 each appear twice.
+
+Example 2:
+Input: `nums = [1,1,2]`
+Output: `[1]`
+Explanation: Only the number 1 appears twice.
+
+Example 3:
+Input: `nums = [1]`
+Output: `[]`
+Explanation: No duplicates present.
+
+**Follow‑up**
+Could you modify the array in‑place to achieve the solution?
 
 ---
 
 ## 💻 Starter Function
 
 ```python
-def find_max_length(nums: List[int]) -> int:
+from typing import List
+
+def find_duplicates(nums: List[int]) -> List[int]:
+    pass
 ```
 
 ---
 
 ## 🧠 AI Auto-Think Pedagogical Reasoning
 
-> Previous questions (Linear Search, Remove Duplicates from Sorted, Contains Duplicate) practiced direct array traversal, in-place removal on sorted arrays, and hash-set-based existence checking for duplicates. This problem shifts the focus from checking element existence to using a hash map for cumulative frequency/count tracking—a core pattern in Frequency & Hash Sets. By transforming each 0 to -1 and maintaining a running sum, the problem reduces to finding the longest distance between two indices with the same cumulative sum. The key complementary twist is the edge boundary optimization: initializing the hash map with `{0: -1}` handles the case where a valid subarray starts from index 0. This avoids the duplicate mechanics of raw-element duplicate checking and instead abstracts frequency into prefix sum differences, reinforcing the hash map as a frequency tracker rather than a simple set, and naturally extending the linear traversal pattern into prefix-sum-based subarray optimization.
+> Previously, students practiced basic frequency checking with 'Contains Duplicate' (just detecting any duplicate) and in‑place duplicate removal in a sorted array. They also saw a prefix‑sum hash‑set variation for subarray sums. The next logical step is to apply the frequency/hash‑set idea under stricter in‑place constraints: using the array itself as a hash map by marking visited indices (e.g., negating values). This reinforces the core concept of tracking frequencies while introducing an edge‑boundary optimization (values are bounded by 1..n) and avoids extra space, providing a complementary twist on Frequency & Hash Sets – Part 2.
 ---
 
 ## 📁 Files
