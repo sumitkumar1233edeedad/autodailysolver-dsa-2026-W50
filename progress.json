@@ -1,14 +1,14 @@
 {
   "repository_name": "autodailysolver-dsa-2026-W50",
   "total_target": 112,
-  "total_solved": 2,
-  "completion_percentage": 1.8,
+  "total_solved": 3,
+  "completion_percentage": 2.7,
   "is_completed": false,
   "current_pointer": {
     "day": 1,
     "level": 2,
-    "question": 1,
-    "folder_path": "day-01/level-02/question-01/"
+    "question": 2,
+    "folder_path": "day-01/level-02/question-02/"
   },
   "solved_solutions": [
     {
@@ -29,8 +29,18 @@
       "title": "Remove Duplicates from Sorted Array",
       "difficulty": "Easy",
       "topic": "Arrays & Hashing",
+      "commit_sha": "56ae0a624bed0212f287ccdc700d9f683b783508"
+    },
+    {
+      "day": 1,
+      "level": 2,
+      "question": 1,
+      "folder": "day-01/level-02/question-01/",
+      "title": "Contains Duplicate",
+      "difficulty": "Easy",
+      "topic": "Arrays & Hashing",
       "commit_sha": ""
     }
   ],
-  "last_updated": "2026-12-13T03:32:05.420891+00:00"
+  "last_updated": "2026-12-13T03:52:44.826882+00:00"
 }
