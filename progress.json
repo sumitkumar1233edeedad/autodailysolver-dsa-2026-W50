@@ -1,14 +1,14 @@
 {
   "repository_name": "autodailysolver-dsa-2026-W50",
   "total_target": 112,
-  "total_solved": 6,
-  "completion_percentage": 5.4,
+  "total_solved": 7,
+  "completion_percentage": 6.2,
   "is_completed": false,
   "current_pointer": {
     "day": 1,
     "level": 4,
-    "question": 1,
-    "folder_path": "day-01/level-04/question-01/"
+    "question": 2,
+    "folder_path": "day-01/level-04/question-02/"
   },
   "solved_solutions": [
     {
@@ -69,8 +69,18 @@
       "title": "Merge Sorted Array",
       "difficulty": "Easy",
       "topic": "Arrays & Hashing",
+      "commit_sha": "4bac64290e2a2c0d1f373590edf9ba30a928df20"
+    },
+    {
+      "day": 1,
+      "level": 4,
+      "question": 1,
+      "folder": "day-01/level-04/question-01/",
+      "title": "Minimum Size Subarray Sum",
+      "difficulty": "Medium",
+      "topic": "Arrays & Hashing",
       "commit_sha": ""
     }
   ],
-  "last_updated": "2026-12-13T04:29:38.637069+00:00"
+  "last_updated": "2026-12-13T04:44:22.570816+00:00"
 }
