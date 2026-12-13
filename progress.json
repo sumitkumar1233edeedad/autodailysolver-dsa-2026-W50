@@ -1,14 +1,14 @@
 {
   "repository_name": "autodailysolver-dsa-2026-W50",
   "total_target": 112,
-  "total_solved": 5,
-  "completion_percentage": 4.5,
+  "total_solved": 6,
+  "completion_percentage": 5.4,
   "is_completed": false,
   "current_pointer": {
     "day": 1,
-    "level": 3,
-    "question": 2,
-    "folder_path": "day-01/level-03/question-02/"
+    "level": 4,
+    "question": 1,
+    "folder_path": "day-01/level-04/question-01/"
   },
   "solved_solutions": [
     {
@@ -59,8 +59,18 @@
       "title": "Move Zeroes",
       "difficulty": "Easy",
       "topic": "Arrays & Hashing",
+      "commit_sha": "08b38b2c8c894ea2b49904c4d7547436483d1c08"
+    },
+    {
+      "day": 1,
+      "level": 3,
+      "question": 2,
+      "folder": "day-01/level-03/question-02/",
+      "title": "Merge Sorted Array",
+      "difficulty": "Easy",
+      "topic": "Arrays & Hashing",
       "commit_sha": ""
     }
   ],
-  "last_updated": "2026-12-13T04:28:23.820744+00:00"
+  "last_updated": "2026-12-13T04:29:38.637069+00:00"
 }
