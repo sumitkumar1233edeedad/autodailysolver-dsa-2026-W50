@@ -1,14 +1,14 @@
 {
   "repository_name": "autodailysolver-dsa-2026-W50",
   "total_target": 112,
-  "total_solved": 1,
-  "completion_percentage": 0.9,
+  "total_solved": 2,
+  "completion_percentage": 1.8,
   "is_completed": false,
   "current_pointer": {
     "day": 1,
-    "level": 1,
-    "question": 2,
-    "folder_path": "day-01/level-01/question-02/"
+    "level": 2,
+    "question": 1,
+    "folder_path": "day-01/level-02/question-01/"
   },
   "solved_solutions": [
     {
@@ -19,8 +19,18 @@
       "title": "Linear Search in an Array",
       "difficulty": "Easy",
       "topic": "Arrays & Hashing",
+      "commit_sha": "a97f83d051ef8c65571eb4db8f7c446854d95e94"
+    },
+    {
+      "day": 1,
+      "level": 1,
+      "question": 2,
+      "folder": "day-01/level-01/question-02/",
+      "title": "Remove Duplicates from Sorted Array",
+      "difficulty": "Easy",
+      "topic": "Arrays & Hashing",
       "commit_sha": ""
     }
   ],
-  "last_updated": "2026-12-13T03:09:56.639317+00:00"
+  "last_updated": "2026-12-13T03:32:05.420891+00:00"
 }
