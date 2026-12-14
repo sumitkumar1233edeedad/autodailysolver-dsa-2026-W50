@@ -11,43 +11,21 @@
 
 ## 📝 Problem Statement
 
-**Problem**
-Given a string `s` represented as an array of characters `s`, reverse the array in-place using O(1) extra memory.
-
-**Constraints**
-- 1 <= s.length <= 10^5
-- s[i] is a printable ASCII character.
-
-**Examples**
-
-Example 1:
-Input: s = ["h","e","l","l","o"]
-Output: ["o","l","l","e","h"]
-
-Example 2:
-Input: s = ["H","a","n","n","a","h"]
-Output: ["h","a","n","n","a","H"]
-
-**Note**
-You must modify the input array directly with O(1) extra space.
+Given a string `s` represented as an array of characters, reverse the array in-place using O(1) extra memory.\n\n**Constraints**\n- 1 <= s.length <= 10^5\n- s contains printable ASCII characters.\n\n**Examples**\n\nExample 1:\nInput: s = [\"h\",\"e\",\"l\",\"l\",\"o\"]\nOutput: [\"o\",\"l\",\"l\",\"e\",\"h\"]\n\nExample 2:\nInput: s = [\"H\",\"a\",\"n\",\"n\",\"a\",\"h\"]\nOutput: [\"h\",\"a\",\"n\",\"n\",\"a\",\"H\"]
 
 ---
 
 ## 💻 Starter Function
 
 ```python
-def reverseString(s: List[str]) -> None:
-    """
-    Do not return anything, modify s in-place instead.
-    """
-    pass
+def reverseString(s: List[str]) -> None:\n    \"\"\"\n    Do not return anything, modify s in-place instead.\n    \"\"\"
 ```
 
 ---
 
 ## 🧠 AI Auto-Think Pedagogical Reasoning
 
-> Previous questions focused on interval manipulation, matrix transformations, and sorting colors—problems that used two pointers but in more complex contexts (e.g., merging intervals, zero‑setting, partitioning). To solidify the foundational two‑end traversal pattern, the next logical step is a classic, straightforward problem: reversing an array/string by swapping elements from the two ends toward the center. This reinforces the core mechanics of left/right pointers meeting at the middle, performing in‑place swaps, and using O(1) extra space, without overlapping any previously solved titles or mechanics.
+> Previous days focused on array transformation problems like sorting colors, rotating images, zeroing matrices, and interval manipulations—each required more complex state tracking or multiple passes. Today's slot introduces the foundational Two Pointers pattern: two‑end traversal where left and right pointers move toward each other to perform an in‑place operation. Reversing a string is the canonical easy problem that embodies this core mechanic: left starts at 0, right at n‑1, swap elements, and move inward until they meet. It reinforces pointer manipulation, O(1) space, and linear time without overlapping with any previously solved titles or slugs, providing a clean stepping stone toward harder two‑pointer challenges.
 ---
 
 ## 📁 Files
