@@ -1,14 +1,14 @@
 {
   "repository_name": "autodailysolver-dsa-2026-W50",
   "total_target": 112,
-  "total_solved": 15,
-  "completion_percentage": 13.4,
+  "total_solved": 16,
+  "completion_percentage": 14.3,
   "is_completed": false,
   "current_pointer": {
-    "day": 1,
-    "level": 8,
-    "question": 2,
-    "folder_path": "day-01/level-08/question-02/"
+    "day": 2,
+    "level": 1,
+    "question": 1,
+    "folder_path": "day-02/level-01/question-01/"
   },
   "solved_solutions": [
     {
@@ -159,8 +159,18 @@
       "title": "Maximum Total Length of Up to K Non-Overlapping Intervals",
       "difficulty": "Hard",
       "topic": "Arrays & Hashing",
+      "commit_sha": "d6762bff86e4409e9874c0633080302dabf1418d"
+    },
+    {
+      "day": 1,
+      "level": 8,
+      "question": 2,
+      "folder": "day-01/level-08/question-02/",
+      "title": "Remove Overlapping Intervals In-Place",
+      "difficulty": "Hard",
+      "topic": "Arrays & Hashing",
       "commit_sha": ""
     }
   ],
-  "last_updated": "2026-12-14T03:59:25.079544+00:00"
+  "last_updated": "2026-12-14T04:16:39.177280+00:00"
 }
