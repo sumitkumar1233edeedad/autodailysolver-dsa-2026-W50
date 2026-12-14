@@ -2,7 +2,7 @@
   "schema_version": "2.0.0",
   "repository_name": "autodailysolver-dsa-2026-W50",
   "year": 2026,
-  "iso_week": 50,
+  "iso_week": 51,
   "user": "admin",
   "daily_target": 16,
   "fixed_levels_per_day": 8,

@@ -1,14 +1,14 @@
 {
   "repository_name": "autodailysolver-dsa-2026-W50",
   "total_target": 112,
-  "total_solved": 14,
-  "completion_percentage": 12.5,
+  "total_solved": 15,
+  "completion_percentage": 13.4,
   "is_completed": false,
   "current_pointer": {
     "day": 1,
     "level": 8,
-    "question": 1,
-    "folder_path": "day-01/level-08/question-01/"
+    "question": 2,
+    "folder_path": "day-01/level-08/question-02/"
   },
   "solved_solutions": [
     {
@@ -149,8 +149,18 @@
       "title": "Set Matrix Zeroes",
       "difficulty": "Medium",
       "topic": "Arrays & Hashing",
+      "commit_sha": "44fe58a2c2080b07cf2e634e52ded1b6c73c0d6c"
+    },
+    {
+      "day": 1,
+      "level": 8,
+      "question": 1,
+      "folder": "day-01/level-08/question-01/",
+      "title": "Maximum Total Length of Up to K Non-Overlapping Intervals",
+      "difficulty": "Hard",
+      "topic": "Arrays & Hashing",
       "commit_sha": ""
     }
   ],
-  "last_updated": "2026-12-13T07:58:39.519520+00:00"
+  "last_updated": "2026-12-14T03:59:25.079544+00:00"
 }
